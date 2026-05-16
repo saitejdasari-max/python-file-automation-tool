@@ -1,0 +1,17 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# File Automator — Python dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+# Runtime dependencies
+# (The project intentionally uses only the Python standard library at runtime
+#  so there are no third-party runtime packages to install.)
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Development / testing dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: linting & formatting (recommended for CI)
+# ruff>=0.4.0
+# black>=24.0.0
+# mypy>=1.9.0
