@@ -1,4 +1,4 @@
-# 🗂 File Automator
+# 🗂 python-file-automation-tool
 
 > A production-level Python CLI tool that automatically organises files into categorised folders — with duplicate handling, intelligent renaming, dry-run mode, and a full logging system.
 
